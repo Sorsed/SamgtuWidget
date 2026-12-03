@@ -1,0 +1,7 @@
+-keepattributes *Annotation*,InnerClasses
+-dontnote kotlinx.serialization.AnnotationsKt
+-keepclassmembers class kotlinx.serialization.json.** { *** Companion; }
+-keepclasseswithmembers class kotlinx.serialization.json.** { kotlinx.serialization.KSerializer serializer(...); }
+-keep,includedescriptorclasses class com.samgtu.widget.**$$serializer { *; }
+-keepclassmembers class com.samgtu.widget.** { *** Companion; }
+-keepclasseswithmembers class com.samgtu.widget.** { kotlinx.serialization.KSerializer serializer(...); }

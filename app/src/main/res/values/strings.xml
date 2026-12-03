@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">СамГТУ Расписание</string>
+    <string name="widget_label">Расписание СамГТУ</string>
+    <string name="widget_description">Показывает пары на сегодня/завтра и обратный отсчёт до следующей пары</string>
+</resources>
